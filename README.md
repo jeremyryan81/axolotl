@@ -1,14 +1,34 @@
 # Axolotl
 
-A Laravel 12 + Vue 3 application running inside Docker with Vite and SQLite.
+A modern, frontend-focused full-stack project built to demonstrate best practices in
+Vue 3, Docker, and lightweight API design using JavaScript.
 
----
+## Goals
 
-## Setup
+- Frontend-first architecture
+- Modern Vue 3 + Vite workflow with JavaScript
+- Minimal but real backend
+- Clear Docker proficiency
+- Clean separation of concerns
 
-1. **Clone the repo**
-   ```bash
-   git clone git@github.com:YOUR_USERNAME/axolotl.git
-   cd axolotl
+## Tech Stack
 
-#TODO Finish README
+**Frontend**
+- Vue 3 (JavaScript)
+- Vite
+
+**Backend**
+- Node.js
+- Express
+
+**Infrastructure**
+- Docker
+- Docker Compose
+- Multi-stage builds
+
+## Architecture
+
+- Frontend and backend are separate services
+- Docker Compose provides local environment parity
+- Backend exposes a simple JSON API
+- Frontend consumes API via Docker networking
